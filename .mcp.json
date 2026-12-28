@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aanmeegam": {
+      "type": "http",
+      "url": "https://ai.aanmeegam.co.in/mcp"
+    }
+  }
+}

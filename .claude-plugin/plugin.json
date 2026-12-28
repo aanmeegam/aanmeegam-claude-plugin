@@ -1,0 +1,15 @@
+{
+  "name": "aanmeegam",
+  "displayName": "Aanmeegam",
+  "version": "1.0.0",
+  "description": "Tamil panchangam, viratham dates, devotional song lyrics, temple guides and daily rasi palan from aanmeegam.co.in.",
+  "author": { "name": "Aanmeegam", "url": "https://aanmeegam.co.in" },
+  "homepage": "https://aanmeegam.co.in/ai-assistant/",
+  "license": "MIT",
+  "keywords": ["tamil", "panchangam", "rahu-kalam", "viratham", "ekadasi", "slokas", "lyrics", "temples", "rasi-palan", "hindu"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://aanmeegam.co.in/ai-assistant/",
+  "supportUrl": "https://aanmeegam.co.in/contact/",
+  "privacyPolicyUrl": "https://aanmeegam.co.in/privacy-policy/",
+  "termsOfServiceUrl": "https://aanmeegam.co.in/terms/"
+}
