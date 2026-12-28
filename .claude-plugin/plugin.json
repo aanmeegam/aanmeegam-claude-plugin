@@ -7,7 +7,7 @@
   "homepage": "https://aanmeegam.co.in/ai-assistant/",
   "license": "MIT",
   "keywords": ["tamil", "panchangam", "rahu-kalam", "viratham", "ekadasi", "slokas", "lyrics", "temples", "rasi-palan", "hindu"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://aanmeegam.co.in/ai-assistant/",
   "supportUrl": "https://aanmeegam.co.in/contact/",
   "privacyPolicyUrl": "https://aanmeegam.co.in/privacy-policy/",
